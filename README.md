@@ -164,6 +164,10 @@ The recommended free deployment target is Streamlit Community Cloud.
 5. Set the entry point to `proposal_app.py`.
 6. Deploy.
 
+## Demo
+
+[Watch the project recording](https://drive.google.com/file/d/1B2Ppftg3F8NEYlhCV4tmj2-RguhSKL7Y/view?usp=sharing)
+
 ## Important limitations
 
 - Stock performance is close to chance and is not reliable enough for real
