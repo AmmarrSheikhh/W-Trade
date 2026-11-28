@@ -1,6 +1,6 @@
 # W Trade
 
-W Trade is a university project that combines stock-direction prediction,
+W Trade is a project that combines stock-direction prediction,
 news sentiment analysis, backtesting, and portfolio-risk analysis in an
 interactive Streamlit dashboard.
 
@@ -153,16 +153,6 @@ Optional columns:
 - openpyxl
 - xlrd
 
-## Deployment
-
-The recommended free deployment target is Streamlit Community Cloud.
-
-1. Push this repository to GitHub.
-2. Open Streamlit Community Cloud.
-3. Create a new app.
-4. Select this repository and the main branch.
-5. Set the entry point to `proposal_app.py`.
-6. Deploy.
 
 ## Demo
 
@@ -193,4 +183,3 @@ stock_prices_cleaned.xls
 stock_news_cleaned.xls
 ```
 
-Do not upload virtual-environment folders or local caches.
