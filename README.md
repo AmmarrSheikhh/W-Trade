@@ -1,5 +1,11 @@
 # W Trade
 
+## Demo
+
+[Watch the project recording](https://drive.google.com/file/d/1B2Ppftg3F8NEYlhCV4tmj2-RguhSKL7Y/view?usp=sharing)
+
+
+
 W Trade is a project that combines stock-direction prediction,
 news sentiment analysis, backtesting, and portfolio-risk analysis in an
 interactive Streamlit dashboard.
@@ -153,10 +159,6 @@ Optional columns:
 - openpyxl
 - xlrd
 
-
-## Demo
-
-[Watch the project recording](https://drive.google.com/file/d/1B2Ppftg3F8NEYlhCV4tmj2-RguhSKL7Y/view?usp=sharing)
 
 ## Important limitations
 
